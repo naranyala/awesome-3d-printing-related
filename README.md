@@ -520,6 +520,7 @@ Web-based and desktop utilities for 3D printing workflows.
 ### Cost Calculators
 
 - [3D Print Cost Calculator](https://calc3dprint.com/) - G-code parsing; Material, time, failure, depreciation, labor costs
+- [Print3DPricing](https://print3dpricing.com/filament-price-index/) - Compare filament prices per kilogram and calculate material cost for a given part weight using manufacturer store prices.
 - [Prusa Print Cost Calculator](https://blog.prusa3d.com/3d-printing-price-calculator_38905/) - Material cost estimation
 - [3DSPRO Cost Calculator](https://3dspro.com/resources/blog/3d-printing-cost-calculators) - Service pricing comparison
 - [Volaryx](https://volaryx.com/) - Instant quote generator for print services
